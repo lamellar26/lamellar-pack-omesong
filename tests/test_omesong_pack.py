@@ -211,7 +211,7 @@ def test_lamellar_pack_register_integration() -> None:
     assert "omesong" in api.commands
 
     inspected = json.loads(api.tools["omesong_inspect_pack"]({}, {}))
-    assert inspected["version"] == "0.1.0"
+    assert inspected["version"] == "0.1.1"
     assert len(inspected["archetypes"]) == 2
 
     routed = json.loads(api.tools["omesong_route"]({"fuel_json": json.dumps({"topic": "Harbor rain", "mood": "lament"})}, {}))
