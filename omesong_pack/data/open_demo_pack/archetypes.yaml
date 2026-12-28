@@ -1,0 +1,28 @@
+archetypes:
+  - id: open_hk_cantopop_ballad
+    name_zh: 港式粵語抒情流行（示範原模）
+    name_en: Hong Kong Cantopop Lyrical Ballad (Open Demo)
+    moods: ["trust", "ballad", "hope", "reflective", "pop", "wisdom"]
+    musical_profile:
+      key_preference: ["G major", "D major", "C major", "F major"]
+      mode: major
+      time_sig: "4/4"
+      bpm_range: [72, 86]
+      vocal_range_cap_semitones: 16
+      target_0243_min: 0.72
+      target_inversion_max: 0.25
+    arrangement_hint: "Warm concert grand piano, fingerpicked acoustic guitar, lush strings lifting in chorus, natural breathing pauses, instrumental outro fade."
+
+  - id: open_triple_waltz_acoustic
+    name_zh: 三拍原聲華爾滋（示範原模）
+    name_en: 3/4 Triple-Meter Acoustic Waltz (Open Demo)
+    moods: ["lament", "waltz", "intimate", "rest", "prayer", "nostalgic", "folk"]
+    musical_profile:
+      key_preference: ["E minor", "A minor", "D minor", "G major"]
+      mode: minor
+      time_sig: "3/4"
+      bpm_range: [68, 84]
+      vocal_range_cap_semitones: 15
+      target_0243_min: 0.72
+      target_inversion_max: 0.25
+    arrangement_hint: "Flowing 3/4 acoustic piano waltz arpeggios, expressive solo cello, light acoustic guitar, unhurried breath phrasing, gentle ritardando instrumental outro."

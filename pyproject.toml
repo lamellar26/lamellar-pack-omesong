@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lamellar-pack-omesong"
+dynamic = ["version"]
+description = "Lightweight pure-Python music quality, Cantonese 0243 tone-melody alignment, KL01-KL07 kill-lines, and 20-pt Poetics pre-composition armor plate for Lamellar and Ome Song."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "Ome Song & Lamellar Authors"}]
+keywords = ["cantonese", "music", "ai-music", "0243", "jyutping", "lamellar", "omesong", "songwriting", "poetics"]
+dependencies = [
+    "PyYAML>=6.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+pinyin = ["pypinyin>=0.50"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://omesong.org"
+Source = "https://github.com/lamellar26/lamellar-pack-omesong"
+"Main Factory" = "https://github.com/omesong/ome-song"
+Lamellar = "https://lamellar.org"
+
+[tool.setuptools]
+py-modules = ["pack"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["omesong_pack*"]
+
+[tool.setuptools.package-data]
+omesong_pack = [
+    "data/*.json",
+    "data/open_demo_pack/*.json",
+    "data/open_demo_pack/*.yaml",
+    "data/open_demo_pack/locales/*.json",
+]
+
+[tool.setuptools.data-files]
+"share/lamellar-pack-omesong" = ["pack.json"]
+
+[tool.setuptools.dynamic]
+version = {attr = "omesong_pack.__version__"}

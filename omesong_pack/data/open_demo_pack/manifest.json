@@ -1,0 +1,8 @@
+{
+  "pack_id": "open-demo-craft",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "default_locale": "zh-HK",
+  "supported_locales": ["zh-HK", "en"],
+  "description": "Two original open-source demonstration archetypes and Poetics schemas bundled with lamellar-pack-omesong."
+}

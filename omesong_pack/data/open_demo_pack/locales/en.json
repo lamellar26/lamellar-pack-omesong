@@ -1,0 +1,15 @@
+{
+  "locale": "en",
+  "ai_cliche_blacklist": [
+    "neon lights in the concrete jungle",
+    "tapestry of dreams",
+    "symphony of the soul",
+    "whispering shadows of destiny"
+  ],
+  "meta_leak_blacklist": [
+    "as an ai language model",
+    "here are the lyrics",
+    "todo:",
+    "placeholder"
+  ]
+}

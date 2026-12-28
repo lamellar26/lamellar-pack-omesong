@@ -1,0 +1,53 @@
+emotion_arcs:
+  - id: OEA01_honest_tension_to_quiet_resolve
+    domain: reflective_tension
+    name_zh: 誠實張力轉向安靜篤定
+    name_en: Honest Tension to Quiet Resolve
+    curve_temp_1to5: [2, 3, 4, 3, 2]
+    anti_cheap_hope_rule: "Hold honest weight in Verse 1 and Pre-Chorus before earning a grounded turn; avoid abrupt sloganized cheer."
+
+  - id: OEA02_stillness_to_open_horizon
+    domain: luminous_hope
+    name_zh: 靜謐微光推向開闊遠景
+    name_en: Quiet Stillness to Open Horizon
+    curve_temp_1to5: [1, 2, 4, 5, 3]
+    anti_cheap_hope_rule: "Anchor the opening in one tangible sensory detail before widening the perspective in the chorus."
+
+scene_storyboards:
+  - id: OSB01_rain_window_to_dawn_road
+    domain: reflective_tension
+    name_zh: 雨窗近景至破曉長路
+    name_en: Rain Window Close-Up to Dawn Road
+    shot_v1_opening: "Start with a concrete tactile detail (rain on glass, cold stone, harbor mist, or quiet lamplight)."
+    shot_pre_zoom: "Zoom into a physical micro-action (pausing footsteps, lifting eyes, holding breath)."
+    shot_chorus_open: "Widen the camera to sky, sea, or open road as the vocal melody lifts."
+    shot_outro_callback: "Return to the opening object with transformed emotional lighting."
+
+  - id: OSB02_stream_tree_to_seasons
+    domain: luminous_hope
+    name_zh: 溪畔樹影至四季輪轉
+    name_en: Streamside Tree to Turning Seasons
+    shot_v1_opening: "Ground Verse 1 in water, root, wind, or leaf imagery with zero abstract slogans."
+    shot_pre_zoom: "Contrast passing wind or dust with steady depth beneath the surface."
+    shot_chorus_open: "Open into resonant vocal sustain on open Cantonese vowels."
+    shot_outro_callback: "Echo a key noun from Verse 1 in a softer, resolved cadence."
+
+rhetoric_moves:
+  - id: ORM01_concrete_sensory_opener
+    name_zh: 實體感官起筆
+    structural_formula: "Open Line 1 with >=2 concrete physical nouns (water, light, wind, road, window) instead of abstract concepts."
+  - id: ORM02_concessive_hinge
+    name_zh: 轉折虛詞承重
+    structural_formula: "Use literary hinge particles (縱然/卻/仍/未曾/豈) to pivot from honest tension into earned resolve."
+  - id: ORM03_micro_action_anchor
+    name_zh: 微動作定焦
+    structural_formula: "Embed at least 2 bodily micro-actions (抬頭/停步/回首/側耳/輕拭) so listeners visualize a human moment."
+  - id: ORM04_varying_breath_cadence
+    name_zh: 錯落氣口句長
+    structural_formula: "Avoid monotonous equal-length 7-7-7-7 lines; vary phrase length (std >= 1.25 chars) for natural singing breath."
+  - id: ORM05_bookend_imagery_echo
+    name_zh: 首尾意象回扣
+    structural_formula: "Reuse at least one concrete physical image from Verse 1 inside the Outro to close the narrative loop."
+  - id: ORM06_epigram_chorus_hook
+    name_zh: 副歌金句凝鍊
+    structural_formula: "Craft one quotable 7-12 char hook line combining concrete imagery + verb tension + open vowel ending."

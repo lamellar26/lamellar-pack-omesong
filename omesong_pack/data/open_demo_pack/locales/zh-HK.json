@@ -1,0 +1,19 @@
+{
+  "locale": "zh-HK",
+  "ai_cliche_blacklist": [
+    "在繁忙的都市裡",
+    "在喧囂的世界中",
+    "燈火闌珊處",
+    "星辰大海",
+    "雙向奔赴",
+    "破繭成蝶",
+    "歲月靜好"
+  ],
+  "meta_leak_blacklist": [
+    "作為一個AI",
+    "以下是一首",
+    "歌詞如下",
+    "TODO:",
+    "PLACEHOLDER"
+  ]
+}
