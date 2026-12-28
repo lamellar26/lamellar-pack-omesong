@@ -23,7 +23,7 @@ dev = ["pytest>=7.0"]
 [project.urls]
 Homepage = "https://omesong.org"
 Source = "https://github.com/lamellar26/lamellar-pack-omesong"
-"Main Factory" = "https://github.com/omesong/ome-song"
+"Main Factory" = "https://github.com/omesong/omesong"
 Lamellar = "https://lamellar.org"
 
 [tool.setuptools]

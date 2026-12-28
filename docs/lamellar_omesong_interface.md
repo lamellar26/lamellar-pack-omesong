@@ -3,7 +3,7 @@
 This document defines the exact integration contract between:
 - **`lamellar26/lamellar`** (Lamellar Core Agent Armor Host, `>=0.2.12`)
 - **`lamellar26/lamellar-pack-omesong`** (Lightweight pure-Python Music Quality & Poetics Armor Plate)
-- **`omesong/ome-song`** (Independent AI Music Factory CLI & Multimodal Pipeline at `omesong.org`)
+- **`omesong/omesong`** (Independent AI Music Factory CLI & Multimodal Pipeline at `omesong.org`)
 - **`lamellar26/lamellar-pack-bibleome`** (Optional upstream OIA Fuel producer for Scripture songwriting)
 
 ---

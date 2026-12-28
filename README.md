@@ -7,7 +7,7 @@
 
 **Lightweight, 0% GPU Cantonese & Multilingual Song Quality + Poetics Armor Plate** for [Lamellar](https://lamellar.org) and [Ome Song](https://omesong.org).
 
-> **輕量級、0% GPU 粵語／多語言 AI 音樂質檢與文學前閘能力甲**：只需純 Python + NumPy + PyYAML，零重型音訊模型依賴，既可獨立掛載進 `lamellar` 引擎，亦是主工場 [`omesong/ome-song`](https://github.com/omesong/ome-song) 的核心評分依賴。
+> **輕量級、0% GPU 粵語／多語言 AI 音樂質檢與文學前閘能力甲**：只需純 Python + NumPy + PyYAML，零重型音訊模型依賴，既可獨立掛載進 `lamellar` 引擎，亦是主工場 [`omesong/omesong`](https://github.com/omesong/omesong) 的核心評分依賴。
 
 ---
 
@@ -16,7 +16,7 @@
 | Need / 需求 | Package | Dependencies |
 |---|---|---|
 | **Scoring, KL01–KL07 Kill-Lines, 20-pt Poetics Gate, Lamellar Agent Plugin**（評分、歌詞文學前閘、Lamellar 甲片） | **`lamellar-pack-omesong`** *(this repo)* | Pure Python + NumPy + PyYAML (`< 5 MB`, 0% GPU) |
-| **Full Song Rescue, Real-Ear 0243 Audio QA, 4-Window Repaint, Auto Sheet Music PDF, 1080p Karaoke MV**（救歌診斷、0243 修唱、自動五線譜、K 歌 MV） | **[`omesong/ome-song`](https://github.com/omesong/ome-song)** | Installs `lamellar-pack-omesong` + optional `[audio]` (HTDemucs, Meta MMS_FA 300M, LilyPond, FFmpeg) |
+| **Full Song Rescue, Real-Ear 0243 Audio QA, 4-Window Repaint, Auto Sheet Music PDF, 1080p Karaoke MV**（救歌診斷、0243 修唱、自動五線譜、K 歌 MV） | **[`omesong/omesong`](https://github.com/omesong/omesong)** | Installs `lamellar-pack-omesong` + optional `[audio]` (HTDemucs, Meta MMS_FA 300M, LilyPond, FFmpeg) |
 
 ---
 
@@ -95,7 +95,7 @@ lamellar omesong score draft_lyrics.txt --mp3 song.mp3 --midi song.mid
 
 ## Open-Core Ecosystem｜開源生態互導
 
-- **Ome Song Main Factory**: [omesong.org](https://omesong.org) · [`github.com/omesong/ome-song`](https://github.com/omesong/ome-song)
+- **Ome Song Main Factory**: [omesong.org](https://omesong.org) · [`github.com/omesong/omesong`](https://github.com/omesong/omesong)
 - **Lamellar Armor Core**: [lamellar.org](https://lamellar.org) · [`github.com/lamellar26/lamellar`](https://github.com/lamellar26/lamellar)
 - **Flagship Showcase**: [music.bibleome.com](https://music.bibleome.com) · [`github.com/bibleome`](https://github.com/bibleome)
 
